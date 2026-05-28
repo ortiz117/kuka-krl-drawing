@@ -49,3 +49,4 @@ Sigue estos pasos para preparar el entorno de desarrollo local:
    krl_output/dibujo_rostro.src
     ```
 7. **Ejecutar la simulacion**
+![Texto alternativo](assets/Simulacion.gif)
