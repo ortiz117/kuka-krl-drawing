@@ -20,7 +20,7 @@ Sigue estos pasos para preparar el entorno de desarrollo local:
 
 1. **Clonar el repositorio:**
    ```bash
-   git clone [https://github.com/ortiz117/kuka-krl-drawing.git](https://github.com/ortiz117/kuka-krl-drawing.git)
+   git clone https://github.com/ortiz117/kuka-krl-drawing.git
    cd kuka-krl-drawing
     ```
 2. **Crear el entorno virtual:**
@@ -40,3 +40,12 @@ Sigue estos pasos para preparar el entorno de desarrollo local:
    ```bash
    pip install -r requirements.txt
     ```
+5. **Correr la clase principal:**
+   ```bash
+   python src/procesador_imagen.py
+    ```
+6. **Abrir RoboDK y abir el siguiente archivo:**
+   ```bash
+   krl_output/dibujo_rostro.src
+    ```
+7. **Ejecutar la simulacion**
